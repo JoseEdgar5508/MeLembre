@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "274505117804",
+    "project_id": "melembre-d073e",
+    "storage_bucket": "melembre-d073e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274505117804:android:2bfb7ff6bc48b047196849",
+        "android_client_info": {
+          "package_name": "com.example.melembre"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "274505117804-32fgtg5ljul48coh6adsjbvub63dom5j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.melembre",
+            "certificate_hash": "ead3faebc2e9ad46bf292d47c9806ae075adc042"
+          }
+        },
+        {
+          "client_id": "274505117804-a1tvn9cc6eklusosrg05j4r2jflcb05c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHeV1I0HKeBnBJ2iXD1aYdFYoXpONrKBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "274505117804-a1tvn9cc6eklusosrg05j4r2jflcb05c.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "274505117804-polqq45bn7ivrcai5rf77cgprg32d91g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.melembre"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
